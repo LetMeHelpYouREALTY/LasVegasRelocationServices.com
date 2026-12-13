@@ -12,6 +12,7 @@ import { SITE_URL } from "@/lib/business";
 import { getGoogleSiteVerification } from "@/lib/google-verification";
 import { sitewideSchemaGraph } from "@/lib/schema";
 import Script from 'next/script';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 const inter = Inter({
   subsets: ["latin"],
@@ -185,6 +186,7 @@ export default function RootLayout({
             __html: `(function(w,i,d,g,e,t){w["WidgetTrackerObject"]=g;(w[g]=w[g]||function() {(w[g].q=w[g].q||[]).push(arguments);}),(w[g].ds=1*new Date());(e="script"), (t=d.createElement(e)),(e=d.getElementsByTagName(e)[0]);t.async=1;t.src=i; e.parentNode.insertBefore(t,e);}) (window,"https://widgetbe.com/agent",document,"widgetTracker"); window.widgetTracker("create", "WT-XQHVYQWW"); window.widgetTracker("send", "pageview");`,
           }}
         />
+        <SpeedInsights />
       </body>
     </html>
   );
