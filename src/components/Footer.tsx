@@ -310,6 +310,9 @@ export default function Footer() {
               <span>Berkshire Hathaway Affiliate</span>
             </div>
           </div>
+          <p className="mt-4 text-center text-sm text-gray-400">
+            Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC
+          </p>
         </div>
       </div>
     </footer>
