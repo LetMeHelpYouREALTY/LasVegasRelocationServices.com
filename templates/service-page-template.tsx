@@ -53,7 +53,7 @@ const servicePackages = [
       'Feature 4',
       'Feature 5'
     ],
-    bestFor: 'Individuals and small families',
+    bestFor: 'Smaller homes and apartments',
     cta: 'Get Started'
   },
   {
@@ -67,7 +67,7 @@ const servicePackages = [
       'Additional feature 3',
       'Additional feature 4'
     ],
-    bestFor: 'Families and professionals',
+    bestFor: 'Larger homes, 3+ bedrooms',
     cta: 'Get Started'
   },
   {

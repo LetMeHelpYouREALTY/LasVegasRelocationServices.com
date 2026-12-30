@@ -227,7 +227,7 @@ export default function CityNameToLasVegasPage() {
                 </p>
                 <div className="flex items-center text-sm text-gray-500">
                   <Star className="w-4 h-4 text-yellow-400 mr-1" />
-                  <span>Safe, nearby public schools</span>
+                  <span>Nearby public schools; check zoning with CCSD</span>
                 </div>
               </div>
             </div>
@@ -241,7 +241,7 @@ export default function CityNameToLasVegasPage() {
                 </p>
                 <div className="flex items-center text-sm text-gray-500">
                   <Star className="w-4 h-4 text-yellow-400 mr-1" />
-                  <span>Mature, established area</span>
+                  <span>Mature trees and landscaping</span>
                 </div>
               </div>
             </div>
